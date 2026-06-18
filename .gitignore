@@ -1,0 +1,26 @@
+# Binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+
+# Build
+build/
+dist/
+release/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+temp/
